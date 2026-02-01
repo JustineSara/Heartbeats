@@ -15,8 +15,8 @@ Dialogue name: Demo_TowerTelecommand
 False
 ---
 #COMMENT#
-The telecommand left by the worker.
-It commands the tower currently firing missiles and blocking the path. A big button stands out.
+The remote control left behind by the worker.
+It controls the tower, which is currently firing missiles and blocking the path. You locate the "STOP" button.
 ---------------------------------
 #NODEID#
 1
@@ -28,7 +28,7 @@ True
 #COMMENT#
 Push the button.
 #COMMENT#
-Leave the telecommand.
+Leave the remote control alone.
 ---------------------------------
 #NODEID#
 2
@@ -38,7 +38,7 @@ Leave the telecommand.
 False
 ---
 #COMMENT#
-The signal is sent out, switching off the tower.
+After a moment, the tower switches off.
 ---------------------------------
 #NODEID#
 3
@@ -50,7 +50,7 @@ True
 #COMMENT#
 Push the button.
 #COMMENT#
-Leave the telecommand.
+Leave the remote control alone.
 ---------------------------------
 #NODEID#
 4
@@ -60,7 +60,7 @@ Leave the telecommand.
 False
 ---
 #COMMENT#
-The signal is sent out, switching the tower on.
+After a moment, the tower switches back on.
 ---------------------------------
 #NODEID#
 5
@@ -70,8 +70,8 @@ The signal is sent out, switching the tower on.
 False
 ---
 #COMMENT#
-The telecommand left by the worker.
-It commands the tower which is currently not firing. A big button stands out.
+The remote control left behind by the worker.
+It controls the tower, which is currently not firing. You locate the "START" button.
 ---------------------------------
 #NODEID#
 6
@@ -81,8 +81,8 @@ It commands the tower which is currently not firing. A big button stands out.
 False
 ---
 #COMMENT#
-The telecommand left by the worker.
-It commands the broken tower. A big button stands out, now useless.
+The remote control left behind by the worker.
+With the tower broken, it is now useless.
 ---------------------------------
 #NODEID#
 7
@@ -92,6 +92,6 @@ It commands the broken tower. A big button stands out, now useless.
 True
 ---
 #COMMENT#
-Leave the telecommand.
+Leave the remote control alone.
 ---------------------------------
 #END#

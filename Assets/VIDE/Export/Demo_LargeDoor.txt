@@ -15,7 +15,7 @@ Dialogue name: Demo_LargeDoor
 False
 ---
 #COMMENT#
-Behind that large door you can hear muffle cries and young whispering voices. The children are behind but if you do not deactivate the tower first, they will die trying to escape.
+Behind this large door, you can hear muffled cries and young, whispering voices. The children are behind. If they try leaving now, they will be killed by the tower.
 ---------------------------------
 #NODEID#
 1
@@ -27,7 +27,7 @@ True
 #COMMENT#
 Open the door.
 #COMMENT#
-Leave
+Leave.
 ---------------------------------
 #NODEID#
 2
@@ -37,7 +37,7 @@ Leave
 False
 ---
 #COMMENT#
-Behind that large door you can hear muffle cries and young whispering voices. The children are behind. The tower stopped firing, it should now be safe for them to escape.
+Behind this large door, you can hear muffled cries and young, whispering voices. The children are behind. Without the tower firing, they should be able to flee to safety.
 ---------------------------------
 #NODEID#
 3
@@ -49,7 +49,7 @@ True
 #COMMENT#
 Open the door.
 #COMMENT#
-Leave
+Leave.
 ---------------------------------
 #NODEID#
 4
@@ -59,7 +59,7 @@ Leave
 False
 ---
 #COMMENT#
-the door slides upward
+The door slides upward.
 ---------------------------------
 #NODEID#
 5
@@ -71,7 +71,7 @@ True
 #COMMENT#
 Open the door.
 #COMMENT#
-Leave
+Leave.
 ---------------------------------
 #NODEID#
 6
@@ -81,6 +81,6 @@ Leave
 False
 ---
 #COMMENT#
-Behind that large door you can hear muffle cries and young whispering voices. The children are behind. The tower is destroyed, it should now be safe for them to escape.
+Behind this large door, you can hear muffled cries and young, whispering voices. The children are behind. Without the tower firing, they should be able to flee to safety.
 ---------------------------------
 #END#

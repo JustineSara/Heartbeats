@@ -15,7 +15,7 @@ Dialogue name: demo_smalldoor
 False
 ---
 #COMMENT#
-This door leads to the rest of the factory. A good way to leave, but without the children?
+This door leads to the rest of the factory. A good way to leave, but the children are still held captive.
 ---------------------------------
 #NODEID#
 1
@@ -25,9 +25,9 @@ This door leads to the rest of the factory. A good way to leave, but without the
 True
 ---
 #COMMENT#
-Open the door and leave
+Open the door and leave.
 #COMMENT#
-Let the door alone
+Leave the door alone.
 ---------------------------------
 #NODEID#
 2
@@ -37,7 +37,7 @@ Let the door alone
 False
 ---
 #COMMENT#
-you leave
+You leave.
 ---------------------------------
 #NODEID#
 3
@@ -47,7 +47,7 @@ you leave
 False
 ---
 #COMMENT#
-This door leads to the rest of the factory and ultimately outside. You know the way and can lead the children out.
+This door leads to the rest of the factory. You can lead the children outside, to safety.
 ---------------------------------
 #NODEID#
 4
@@ -57,8 +57,8 @@ This door leads to the rest of the factory and ultimately outside. You know the 
 True
 ---
 #COMMENT#
-Open the door and leave
+Open the door and leave.
 #COMMENT#
-Let the door alone
+Leave the door alone.
 ---------------------------------
 #END#
