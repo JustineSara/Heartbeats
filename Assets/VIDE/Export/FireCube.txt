@@ -15,7 +15,7 @@ Dialogue name: FireCube
 False
 ---
 #COMMENT#
-The cube pulses with a red light. There is a button.
+The cube pulses with a red light. There is a small maintainance door that lets you access its inner working.
 ---------------------------------
 #NODEID#
 1
@@ -25,9 +25,9 @@ The cube pulses with a red light. There is a button.
 True
 ---
 #COMMENT#
-Push the button
+Open the maintenance door.
 #COMMENT#
-Do nothing
+Do nothing.
 ---------------------------------
 #NODEID#
 2
@@ -37,8 +37,7 @@ Do nothing
 False
 ---
 #COMMENT#
-The cube's glow dips down to grey.
-There is a button.
+The inner workings revealed, tubes going in every directions. There is a valve that would revert the hot burning liquid's flow.
 ---------------------------------
 #NODEID#
 3
@@ -48,9 +47,11 @@ There is a button.
 True
 ---
 #COMMENT#
-Push the button
+Switch the valve.
 #COMMENT#
-Do nothing
+Close the maintenance door.
+#COMMENT#
+Leave.
 ---------------------------------
 #NODEID#
 4
@@ -60,7 +61,123 @@ Do nothing
 False
 ---
 #COMMENT#
-The cube is grey.
-There is a button.
+The cube glows hot red.
+There is a maintenance door open on its side.
+---------------------------------
+#NODEID#
+7
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+The hot liquid runs backward, the cube dims and turn to grey.
+---------------------------------
+#NODEID#
+5
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+Switch the valve.
+#COMMENT#
+Close the maintenance door.
+#COMMENT#
+Leave.
+---------------------------------
+#NODEID#
+6
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+The cube glows hot red, the maintenance door is back to its original posiiton.
+---------------------------------
+#NODEID#
+9
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+The liquid runs forward again, the cube powers up, turning hot red.
+---------------------------------
+#NODEID#
+10
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+The inner workings revealed, tubes going in every directions. There is a valve that would revert the hot burning liquid's flow.
+---------------------------------
+#NODEID#
+11
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+The cube is dull. Its maintenance door back to its original posiiton.
+---------------------------------
+#NODEID#
+12
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+The cube is grey, inactive. There is a small maintainance door that let's you access its inner working.
+---------------------------------
+#NODEID#
+13
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+Open the maintenance door.
+#COMMENT#
+Leave.
+---------------------------------
+#NODEID#
+15
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+The cube is dull. The maintenance door at its side is open showing the inner workings. A valve in particular control the hot liquid's flow.
+---------------------------------
+#NODEID#
+17
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+With the tower destroyed, those heating cubes lead to nowhere.
+---------------------------------
+#NODEID#
+18
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+Leave the cube alone.
 ---------------------------------
 #END#

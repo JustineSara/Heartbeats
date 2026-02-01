@@ -1,0 +1,86 @@
+Edit the dialogue on the go.
+You can edit and add comments, edit the tags, and set node type.
+Do not attempt to add more nodes: the number of nodes must match when importing the text file.
+Do not modify the IDs.
+Do not add or remove empty lines.
+Do not restructure the data.
+
+Dialogue name: Demo_LargeDoor
+---------------------------------
+#NODEID#
+0
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+Behind that large door you can hear muffle cries and young whispering voices. The children are behind but if you do not deactivate the tower first, they will die trying to escape.
+---------------------------------
+#NODEID#
+1
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+Open the door.
+#COMMENT#
+Leave
+---------------------------------
+#NODEID#
+2
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+Behind that large door you can hear muffle cries and young whispering voices. The children are behind. The tower stopped firing, it should now be safe for them to escape.
+---------------------------------
+#NODEID#
+3
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+Open the door.
+#COMMENT#
+Leave
+---------------------------------
+#NODEID#
+4
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+the door slides upward
+---------------------------------
+#NODEID#
+5
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+Open the door.
+#COMMENT#
+Leave
+---------------------------------
+#NODEID#
+6
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+Behind that large door you can hear muffle cries and young whispering voices. The children are behind. The tower is destroyed, it should now be safe for them to escape.
+---------------------------------
+#END#

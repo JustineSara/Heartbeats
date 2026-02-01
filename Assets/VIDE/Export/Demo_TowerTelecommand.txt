@@ -1,0 +1,97 @@
+Edit the dialogue on the go.
+You can edit and add comments, edit the tags, and set node type.
+Do not attempt to add more nodes: the number of nodes must match when importing the text file.
+Do not modify the IDs.
+Do not add or remove empty lines.
+Do not restructure the data.
+
+Dialogue name: Demo_TowerTelecommand
+---------------------------------
+#NODEID#
+0
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+The telecommand left by the worker.
+It commands the tower currently firing missiles and blocking the path. A big button stands out.
+---------------------------------
+#NODEID#
+1
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+Push the button.
+#COMMENT#
+Leave the telecommand.
+---------------------------------
+#NODEID#
+2
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+The signal is sent out, switching off the tower.
+---------------------------------
+#NODEID#
+3
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+Push the button.
+#COMMENT#
+Leave the telecommand.
+---------------------------------
+#NODEID#
+4
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+The signal is sent out, switching the tower on.
+---------------------------------
+#NODEID#
+5
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+The telecommand left by the worker.
+It commands the tower which is currently not firing. A big button stands out.
+---------------------------------
+#NODEID#
+6
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+The telecommand left by the worker.
+It commands the broken tower. A big button stands out, now useless.
+---------------------------------
+#NODEID#
+7
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+Leave the telecommand.
+---------------------------------
+#END#

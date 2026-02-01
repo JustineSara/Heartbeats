@@ -1,0 +1,719 @@
+Edit the dialogue on the go.
+You can edit and add comments, edit the tags, and set node type.
+Do not attempt to add more nodes: the number of nodes must match when importing the text file.
+Do not modify the IDs.
+Do not add or remove empty lines.
+Do not restructure the data.
+
+Dialogue name: worker
+---------------------------------
+#NODEID#
+0
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+Hey there!
+What are you doing? This is a dangerous place, and quite forbidden for non-personnal!
+---------------------------------
+#NODEID#
+1
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+Oh, I am new here and I got lost, sorry ...
+#COMMENT#
+Don't you recognise who I am?! I am the owner of this place! and you have kept me waiting enough!
+#COMMENT#
+I am sorry, I need your help with something. It is very very important.
+#COMMENT#
+I am here to help you...
+---------------------------------
+#NODEID#
+2
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+wha? how so?
+---------------------------------
+#NODEID#
+3
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+I am a friend of the doctor, he asked me to find you and take over your shift...
+#COMMENT#
+I am a friend of your grand mother, she ask for you urgently. I am here to cover your shift for you.
+#COMMENT#
+The villenous Knives in the Dark want you dead, they have a contract on your head. I am here to help you leave quietly.
+---------------------------------
+#NODEID#
+4
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+No! Is Eva alright?
+---------------------------------
+#NODEID#
+5
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+I don't know. I'm sorry friend. If you give me your gear I can cover your shift and you can check on her.
+---------------------------------
+#NODEID#
+6
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+Thanks friend. Here is everything, you're a life saver.
+---------------------------------
+#NODEID#
+7
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+watch him leave in a hurry
+---------------------------------
+#NODEID#
+8
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+My grandma isit?
+And tomorrow you'll be the future queen maybe?
+Both are dead and you are not supposed to be here.
+So now, come with me or I call security.
+---------------------------------
+#NODEID#
+9
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+Follow him out, leaving behind the opportunity to save those children.
+#COMMENT#
+Refuse to follow and face the soon there security.
+---------------------------------
+#NODEID#
+10
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+Nooo... How? Who? I was betrayed! What should I do now?
+---------------------------------
+#NODEID#
+11
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+If we switch our clothes and gears I can take your place for the rest of your shift and you can run away.
+#COMMENT#
+We can leave now and discreetly, there is a secret entrance behind that shooting tower.
+---------------------------------
+#NODEID#
+12
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+Thank you so much! You are a life saver.
+---------------------------------
+#NODEID#
+13
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+You switch clothes, and watch him run away 
+---------------------------------
+#NODEID#
+14
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+I don't know about that back exit, never heard of it...
+---------------------------------
+#NODEID#
+15
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+Come on, it would not be secret if everyone knew about it.
+Now, can you stop that tower from firing?
+---------------------------------
+#NODEID#
+16
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+Yes. I mean, yes I can. Ok, let's do this.
+---------------------------------
+#NODEID#
+17
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+Let's!
+---------------------------------
+#NODEID#
+18
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+That happened to me all the time when I started. Let me show you around. 
+---------------------------------
+#NODEID#
+19
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+Follow him around, you lost the opportunity to save the children.
+#COMMENT#
+Refuse to follow him around. He leaves saying he will call security.
+---------------------------------
+#NODEID#
+20
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+oh! Sir! I mean Ma'am! Sorry, what can I do for you?
+---------------------------------
+#NODEID#
+21
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+Deactivate that tower immediatly
+#COMMENT#
+You can give me the controller for that tower and leave.
+#COMMENT#
+Dance for me!
+---------------------------------
+#NODEID#
+22
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+Immediatly.
+---------------------------------
+#NODEID#
+23
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+Watch him get a controller from his pocket and push a button.
+---------------------------------
+#NODEID#
+24
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+Are you sure? Of course you are sure!
+---------------------------------
+#NODEID#
+25
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+Indeed!
+---------------------------------
+#NODEID#
+26
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+what?
+---------------------------------
+#NODEID#
+27
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+I insist, dance!
+#COMMENT#
+Kinding. Deactivate that tower immediatly please.
+#COMMENT#
+You can give me the controller for that tower and leave. Don't worry you'll be paid fully for today.
+---------------------------------
+#NODEID#
+28
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+Hmm, ha, heuu ...
+---------------------------------
+#NODEID#
+29
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+Watch him dance awkwardly backward. Then sprinting away from you.
+---------------------------------
+#NODEID#
+30
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+sure, what' you need?
+---------------------------------
+#NODEID#
+31
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+I need you to stop this tower firing.
+#COMMENT#
+I need help saving lives.
+#COMMENT#
+There are children captive behind that tower and these explosions. Be a hero, help me save them.
+---------------------------------
+#NODEID#
+32
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+Hu, ok, what do you need?
+---------------------------------
+#NODEID#
+33
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+I need you to stop that tower from firing.
+---------------------------------
+#NODEID#
+34
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+No can do, I would lose my work if I do that. Now, come with me or I'll call security.
+---------------------------------
+#NODEID#
+35
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+Follow him out, losing the opportunity to save the children
+#COMMENT#
+Disregard him and continue your self-appointed mission. You can hear him leave.
+---------------------------------
+#NODEID#
+36
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+I can do that, but only if you break it so they don't know I helped you.
+---------------------------------
+#NODEID#
+37
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+No can do, I don't have time for that.
+#COMMENT#
+Sure, not a problem.
+#COMMENT#
+What if you come back in an hour to re-activate it? No one the wiser.
+---------------------------------
+#NODEID#
+38
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+No can do too then, I can't risk my job for you. Sorry grand ma'. I won't tell on you at least.
+---------------------------------
+#NODEID#
+39
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+You watch him leave.
+---------------------------------
+#NODEID#
+40
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+Perfect, that's a deal!
+---------------------------------
+#NODEID#
+41
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+Thank you. (do not break the tower)
+#COMMENT#
+Deal. (Shake hands and break the tower)
+#COMMENT#
+Thank you so much, you're a hero. (Pretend to break the tower)
+---------------------------------
+#NODEID#
+42
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+Smart! Let's do that! I'll be off now and back in an hour.
+---------------------------------
+#NODEID#
+43
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+huho
+---------------------------------
+#NODEID#
+44
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+nice
+---------------------------------
+#NODEID#
+45
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+Let's find that secret door now, before the Knives find me ... and you.
+---------------------------------
+#NODEID#
+46
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+Sure...
+---------------------------------
+#NODEID#
+47
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+watch him leave
+---------------------------------
+#NODEID#
+48
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+leave
+---------------------------------
+#NODEID#
+49
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+security is coming
+---------------------------------
+#NODEID#
+50
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+leave
+---------------------------------
+#NODEID#
+51
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+security is on their way
+---------------------------------
+#NODEID#
+52
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+leave
+---------------------------------
+#NODEID#
+53
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+security is on their way
+---------------------------------
+#NODEID#
+54
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+Huho! What happened here?
+---------------------------------
+#NODEID#
+55
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+I destroyed that monstruosity!
+#COMMENT#
+It was broken when I arrived...
+---------------------------------
+#NODEID#
+56
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+Why? How? I will  have to tell them, don't want to be fired.
+---------------------------------
+#NODEID#
+57
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+Sure go ahead.
+#COMMENT#
+Wait, please, I am trying to save children and I could use a bit more time.
+---------------------------------
+#NODEID#
+58
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+leaves calling security
+---------------------------------
+#NODEID#
+59
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+Children? I ... I have kids. I can  give you time but please hurry!
+---------------------------------
+#NODEID#
+60
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+Thanks.
+---------------------------------
+#NODEID#
+61
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+I have to go for now
+---------------------------------
+#NODEID#
+62
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+I have to tell them and security, or maybe you can? I have kids, I really can't lose that job!
+---------------------------------
+#NODEID#
+63
+#TAG#
+
+#ISPLAYER#
+True
+---
+#COMMENT#
+Sure, I will tell them for you, no problem.
+#COMMENT#
+Nope, not here to help you out buddy, that's your problem now.
+---------------------------------
+#NODEID#
+64
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+Thank you so much
+---------------------------------
+#NODEID#
+65
+#TAG#
+
+#ISPLAYER#
+False
+---
+#COMMENT#
+You're so mean!
+---------------------------------
+#END#

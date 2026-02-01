@@ -16,7 +16,6 @@ False
 ---
 #COMMENT#
 From the past, I inherited a weak heart
-... but I am not ready to let go yet
 ---------------------------------
 #NODEID#
 1
@@ -77,7 +76,6 @@ False
 ---
 #COMMENT#
 I looked for a solution, and I found one!
-A time-artifact could keep my futur mechanical heart beating.
 ---------------------------------
 #NODEID#
 9
@@ -88,7 +86,6 @@ False
 ---
 #COMMENT#
 I found the artifact, I drew the schematics,
-and time is upon me.
 ---------------------------------
 #NODEID#
 10
@@ -219,7 +216,6 @@ False
 ---
 #COMMENT#
 Some children are held captive in a factory nearby. I go there and infiltrate.
-Now, I need to deactivate that firing tower so the children can escape.
 ---------------------------------
 #NODEID#
 24
@@ -242,7 +238,6 @@ False
 ---
 #COMMENT#
 I can slow time down to catch a falling tea cup. Or speed it up when things get boring.
-It is fun, but a count-down pounds loud in my head.
 ---------------------------------
 #NODEID#
 27
