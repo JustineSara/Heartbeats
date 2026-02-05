@@ -141,7 +141,7 @@ Nooo... How? Who? I was betrayed! What should I do now?
 True
 ---
 #COMMENT#
-Give me your clothes and gears. I'll cover the rest fo your shift, giving you a head start.
+Give me your clothes and gears. I'll cover the rest of your shift, giving you a head start.
 #COMMENT#
 We can leave now, together. There is a secret door behind that shooting tower.
 ---------------------------------
@@ -226,7 +226,7 @@ True
 #COMMENT#
 Follow him, leaving the children to their fate.
 #COMMENT#
-Refuse. He's unlikely to take it well.
+Refuse. He's unlikely to take it well and might even call for reinforcement. 
 ---------------------------------
 #NODEID#
 20

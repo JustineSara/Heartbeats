@@ -37,6 +37,6 @@ Leave the missile alone.
 False
 ---
 #COMMENT#
-With its thrust reversed, the missle now flies back towards the tower.
+With its thrust reversed, the missile now flies back towards the tower.
 ---------------------------------
 #END#

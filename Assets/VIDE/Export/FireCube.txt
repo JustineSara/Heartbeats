@@ -136,7 +136,7 @@ The cube is cold, and its maintenance door is closed.
 False
 ---
 #COMMENT#
-The cube is cold. There is a small maintainance door that could let s you access its inner workings.
+The cube is cold. There is a small maintenance door that could let you access its inner workings.
 ---------------------------------
 #NODEID#
 13

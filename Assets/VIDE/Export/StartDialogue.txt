@@ -15,7 +15,7 @@ Dialogue name: StartDialogue
 False
 ---
 #COMMENT#
-Ever since I was born, my heart has been weak.
+A few years ago, I had an accident. Since then, my heart has been weak.
 ---------------------------------
 #NODEID#
 1
