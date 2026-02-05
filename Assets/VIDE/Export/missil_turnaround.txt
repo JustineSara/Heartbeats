@@ -15,7 +15,7 @@ Dialogue name: missil_turnaround
 False
 ---
 #COMMENT#
-such a small thing with so much destruction ...
+Such a small thing, to cause so much destruction.
 ---------------------------------
 #NODEID#
 1
@@ -25,9 +25,9 @@ such a small thing with so much destruction ...
 True
 ---
 #COMMENT#
-Turn the missil around.
+Turn the missile around.
 #COMMENT#
-Do nothing.
+Leave the missile alone.
 ---------------------------------
 #NODEID#
 2
@@ -37,6 +37,6 @@ Do nothing.
 False
 ---
 #COMMENT#
-The missil speeds up toward the tower.
+With its thrust reversed, the missile now flies back towards the tower.
 ---------------------------------
 #END#

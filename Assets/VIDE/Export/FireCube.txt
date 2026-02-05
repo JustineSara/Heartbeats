@@ -15,7 +15,7 @@ Dialogue name: FireCube
 False
 ---
 #COMMENT#
-The cube pulses with a red light. There is a small maintainance door that lets you access its inner working.
+The cube pulses with a red light. There is a small maintainance door that lets you access its inner workings.
 ---------------------------------
 #NODEID#
 1
@@ -27,7 +27,7 @@ True
 #COMMENT#
 Open the maintenance door.
 #COMMENT#
-Do nothing.
+Leave the cube alone.
 ---------------------------------
 #NODEID#
 2
@@ -37,7 +37,7 @@ Do nothing.
 False
 ---
 #COMMENT#
-The inner workings revealed, tubes going in every directions. There is a valve that would revert the hot burning liquid's flow.
+The inner workings are revealed; it's a mess of tubes that go in every directions. You notice a valve that might revert the flow of the bright, burning liquid.
 ---------------------------------
 #NODEID#
 3
@@ -47,7 +47,7 @@ The inner workings revealed, tubes going in every directions. There is a valve t
 True
 ---
 #COMMENT#
-Switch the valve.
+Turn the valve.
 #COMMENT#
 Close the maintenance door.
 #COMMENT#
@@ -61,8 +61,8 @@ Leave.
 False
 ---
 #COMMENT#
-The cube glows hot red.
-There is a maintenance door open on its side.
+The cube is so hot it glows red.
+The maintenance door on its side is open.
 ---------------------------------
 #NODEID#
 7
@@ -72,7 +72,7 @@ There is a maintenance door open on its side.
 False
 ---
 #COMMENT#
-The hot liquid runs backward, the cube dims and turn to grey.
+The liquid slows down, stops, and then reverses its direction. The cube dims and turns to grey. You feel the air around you getting colder.
 ---------------------------------
 #NODEID#
 5
@@ -82,7 +82,7 @@ The hot liquid runs backward, the cube dims and turn to grey.
 True
 ---
 #COMMENT#
-Switch the valve.
+Turn the valve.
 #COMMENT#
 Close the maintenance door.
 #COMMENT#
@@ -96,7 +96,7 @@ Leave.
 False
 ---
 #COMMENT#
-The cube glows hot red, the maintenance door is back to its original posiiton.
+The cube is so hot it glows red. The air around it feels arid. The maintenance door is closed again.
 ---------------------------------
 #NODEID#
 9
@@ -106,7 +106,7 @@ The cube glows hot red, the maintenance door is back to its original posiiton.
 False
 ---
 #COMMENT#
-The liquid runs forward again, the cube powers up, turning hot red.
+With the liquid flowing again, the cube rapidly heats back up to glowing-red levels.
 ---------------------------------
 #NODEID#
 10
@@ -116,7 +116,7 @@ The liquid runs forward again, the cube powers up, turning hot red.
 False
 ---
 #COMMENT#
-The inner workings revealed, tubes going in every directions. There is a valve that would revert the hot burning liquid's flow.
+The inner workings are revealed; it's a mess of tubes that go in every directions. You notice a valve that might revert the flow of the bright, burning liquid.
 ---------------------------------
 #NODEID#
 11
@@ -126,7 +126,7 @@ The inner workings revealed, tubes going in every directions. There is a valve t
 False
 ---
 #COMMENT#
-The cube is dull. Its maintenance door back to its original posiiton.
+The cube is cold, and its maintenance door is closed.
 ---------------------------------
 #NODEID#
 12
@@ -136,7 +136,7 @@ The cube is dull. Its maintenance door back to its original posiiton.
 False
 ---
 #COMMENT#
-The cube is grey, inactive. There is a small maintainance door that let's you access its inner working.
+The cube is cold. There is a small maintenance door that could let you access its inner workings.
 ---------------------------------
 #NODEID#
 13
@@ -158,7 +158,7 @@ Leave.
 False
 ---
 #COMMENT#
-The cube is dull. The maintenance door at its side is open showing the inner workings. A valve in particular control the hot liquid's flow.
+The inner workings are revealed; it's a mess of tubes that go in every directions. You notice a valve that might revert the flow of the bright, burning liquid.
 ---------------------------------
 #NODEID#
 17
@@ -168,7 +168,7 @@ The cube is dull. The maintenance door at its side is open showing the inner wor
 False
 ---
 #COMMENT#
-With the tower destroyed, those heating cubes lead to nowhere.
+With the tower destroyed, the heat has nowhere to go and the cubes seem inactive.
 ---------------------------------
 #NODEID#
 18

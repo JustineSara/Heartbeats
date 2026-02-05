@@ -15,8 +15,8 @@ Dialogue name: worker
 False
 ---
 #COMMENT#
-Hey there!
-What are you doing? This is a dangerous place, and quite forbidden for non-personnal!
+You there!
+What are you doing here? This is a forbidden area! It's dangerous!
 ---------------------------------
 #NODEID#
 1
@@ -26,13 +26,13 @@ What are you doing? This is a dangerous place, and quite forbidden for non-perso
 True
 ---
 #COMMENT#
-Oh, I am new here and I got lost, sorry ...
+Oh, sorry! I'm new here, I got lost.
 #COMMENT#
-Don't you recognise who I am?! I am the owner of this place! and you have kept me waiting enough!
+How do you dare speaking to me on that tone?! Don't you recognize me?!! I'm the owner!
 #COMMENT#
-I am sorry, I need your help with something. It is very very important.
+So sorry to bother you, sir, but I do need your help with something. Children are in danger.
 #COMMENT#
-I am here to help you...
+Finally! There you are. I've been looking for you.
 ---------------------------------
 #NODEID#
 2
@@ -52,11 +52,11 @@ wha? how so?
 True
 ---
 #COMMENT#
-I am a friend of the doctor, he asked me to find you and take over your shift...
+I've been sent by The Doctor to take over your shift. You should leave. Now. You don't want to get on his bad side.
 #COMMENT#
-I am a friend of your grand mother, she ask for you urgently. I am here to cover your shift for you.
+Your grandmother had an accident! She's asking for you; doctors don't give her much time. Go, I'll cover your shift.
 #COMMENT#
-The villenous Knives in the Dark want you dead, they have a contract on your head. I am here to help you leave quietly.
+The villainous Knives in the Dark want you dead, they have a contract on your head. I am here to help you leave quietly.
 ---------------------------------
 #NODEID#
 4
@@ -76,7 +76,7 @@ No! Is Eva alright?
 True
 ---
 #COMMENT#
-I don't know. I'm sorry friend. If you give me your gear I can cover your shift and you can check on her.
+I don't know, that's all I was told. I'm sorry. Leave your gear so I can cover your shift, and go check on her!
 ---------------------------------
 #NODEID#
 6
@@ -86,7 +86,7 @@ I don't know. I'm sorry friend. If you give me your gear I can cover your shift 
 False
 ---
 #COMMENT#
-Thanks friend. Here is everything, you're a life saver.
+Thanks, friend. Here is everything; you're a life saver.
 ---------------------------------
 #NODEID#
 7
@@ -96,7 +96,7 @@ Thanks friend. Here is everything, you're a life saver.
 True
 ---
 #COMMENT#
-watch him leave in a hurry
+He leaves in a hurry.
 ---------------------------------
 #NODEID#
 8
@@ -106,10 +106,10 @@ watch him leave in a hurry
 False
 ---
 #COMMENT#
-My grandma isit?
-And tomorrow you'll be the future queen maybe?
-Both are dead and you are not supposed to be here.
-So now, come with me or I call security.
+My grandmother? An accident? How stupid do you think I am?
+Are you going to tell me you're the queen, next?
+Both are dead, and you're clearly not supposed to be here.
+Leave with me quietly, or I'll call security.
 ---------------------------------
 #NODEID#
 9
@@ -119,9 +119,9 @@ So now, come with me or I call security.
 True
 ---
 #COMMENT#
-Follow him out, leaving behind the opportunity to save those children.
+Follow him out, leaving behind the opportunity to save the children.
 #COMMENT#
-Refuse to follow and face the soon there security.
+Take a hostile stance, make it clear he'll need backup if he wants to arrest you.
 ---------------------------------
 #NODEID#
 10
@@ -141,9 +141,9 @@ Nooo... How? Who? I was betrayed! What should I do now?
 True
 ---
 #COMMENT#
-If we switch our clothes and gears I can take your place for the rest of your shift and you can run away.
+Give me your clothes and gears. I'll cover the rest of your shift, giving you a head start.
 #COMMENT#
-We can leave now and discreetly, there is a secret entrance behind that shooting tower.
+We can leave now, together. There is a secret door behind that shooting tower.
 ---------------------------------
 #NODEID#
 12
@@ -163,7 +163,7 @@ Thank you so much! You are a life saver.
 True
 ---
 #COMMENT#
-You switch clothes, and watch him run away 
+You switch clothes, then you watch him run away.
 ---------------------------------
 #NODEID#
 14
@@ -173,7 +173,7 @@ You switch clothes, and watch him run away
 False
 ---
 #COMMENT#
-I don't know about that back exit, never heard of it...
+Are you sure? I've never heard of a secret exit...
 ---------------------------------
 #NODEID#
 15
@@ -183,7 +183,7 @@ I don't know about that back exit, never heard of it...
 True
 ---
 #COMMENT#
-Come on, it would not be secret if everyone knew about it.
+They don't tell most people about it. It wouldn't stay secret otherwise.
 Now, can you stop that tower from firing?
 ---------------------------------
 #NODEID#
@@ -194,7 +194,7 @@ Now, can you stop that tower from firing?
 False
 ---
 #COMMENT#
-Yes. I mean, yes I can. Ok, let's do this.
+I... yes, I think so. Yes, yes I can. Let's do this.
 ---------------------------------
 #NODEID#
 17
@@ -214,7 +214,7 @@ Let's!
 False
 ---
 #COMMENT#
-That happened to me all the time when I started. Let me show you around. 
+Ah, I feel you, it's a bit of a maze. I got lost all the time when I started. Let me show you around.
 ---------------------------------
 #NODEID#
 19
@@ -224,9 +224,9 @@ That happened to me all the time when I started. Let me show you around.
 True
 ---
 #COMMENT#
-Follow him around, you lost the opportunity to save the children.
+Follow him, leaving the children to their fate.
 #COMMENT#
-Refuse to follow him around. He leaves saying he will call security.
+Refuse. He's unlikely to take it well and might even call for reinforcement. 
 ---------------------------------
 #NODEID#
 20
@@ -236,7 +236,7 @@ Refuse to follow him around. He leaves saying he will call security.
 False
 ---
 #COMMENT#
-oh! Sir! I mean Ma'am! Sorry, what can I do for you?
+Oh! Sir! I mean Ma'am! Sorry! What can I do for you?
 ---------------------------------
 #NODEID#
 21
@@ -246,9 +246,9 @@ oh! Sir! I mean Ma'am! Sorry, what can I do for you?
 True
 ---
 #COMMENT#
-Deactivate that tower immediatly
+Deactivate that tower at once! It's not supposed to start shooting before tomorrow!
 #COMMENT#
-You can give me the controller for that tower and leave.
+Give me the remote for that tower. Then leave.
 #COMMENT#
 Dance for me!
 ---------------------------------
@@ -260,7 +260,7 @@ Dance for me!
 False
 ---
 #COMMENT#
-Immediatly.
+Yessir. Ma'am. Sorry.
 ---------------------------------
 #NODEID#
 23
@@ -270,7 +270,7 @@ Immediatly.
 True
 ---
 #COMMENT#
-Watch him get a controller from his pocket and push a button.
+He takes a remote control out of his pocket and pushes one of its buttons.
 ---------------------------------
 #NODEID#
 24
@@ -280,7 +280,7 @@ Watch him get a controller from his pocket and push a button.
 False
 ---
 #COMMENT#
-Are you sure? Of course you are sure!
+Are you sure? Of course you are sure! Apologies, sir. Ma'am!
 ---------------------------------
 #NODEID#
 25
@@ -290,7 +290,7 @@ Are you sure? Of course you are sure!
 True
 ---
 #COMMENT#
-Indeed!
+Stop fretting and just do it, I don't like wasting time.
 ---------------------------------
 #NODEID#
 26
@@ -300,7 +300,7 @@ Indeed!
 False
 ---
 #COMMENT#
-what?
+You want me to...what?
 ---------------------------------
 #NODEID#
 27
@@ -310,11 +310,11 @@ what?
 True
 ---
 #COMMENT#
-I insist, dance!
+Dance. Do I need to repeat myself? I don't like repeating myself. It makes me angry. You won't like me when I'm angry.
 #COMMENT#
-Kinding. Deactivate that tower immediatly please.
+Just kidding, sorry. I do need you to deactivate that tower, though. Right. Now.
 #COMMENT#
-You can give me the controller for that tower and leave. Don't worry you'll be paid fully for today.
+Give me the remote for the tower, I need to check something. You can continue your round, I'll catch you later to give it back.
 ---------------------------------
 #NODEID#
 28
@@ -324,7 +324,7 @@ You can give me the controller for that tower and leave. Don't worry you'll be p
 False
 ---
 #COMMENT#
-Hmm, ha, heuu ...
+Er... Hum... Well...
 ---------------------------------
 #NODEID#
 29
@@ -334,7 +334,7 @@ Hmm, ha, heuu ...
 True
 ---
 #COMMENT#
-Watch him dance awkwardly backward. Then sprinting away from you.
+He starts dancing awkwardly, ever so slightly moving towards the door. After a few moments, he just turns back and start running, away from you.
 ---------------------------------
 #NODEID#
 30
@@ -344,7 +344,7 @@ Watch him dance awkwardly backward. Then sprinting away from you.
 False
 ---
 #COMMENT#
-sure, what' you need?
+Er, sure, I guess. What do you need? What was that about children?
 ---------------------------------
 #NODEID#
 31
@@ -354,11 +354,11 @@ sure, what' you need?
 True
 ---
 #COMMENT#
-I need you to stop this tower firing.
+I need you to stop that tower from firing.
 #COMMENT#
-I need help saving lives.
+I need your help to save their lives!
 #COMMENT#
-There are children captive behind that tower and these explosions. Be a hero, help me save them.
+Children are held captive behind that door. They can't escape through the explosions. Please, help them. Help me save them.
 ---------------------------------
 #NODEID#
 32
@@ -368,7 +368,7 @@ There are children captive behind that tower and these explosions. Be a hero, he
 False
 ---
 #COMMENT#
-Hu, ok, what do you need?
+Hu, ok. What do you need?
 ---------------------------------
 #NODEID#
 33
@@ -388,7 +388,7 @@ I need you to stop that tower from firing.
 False
 ---
 #COMMENT#
-No can do, I would lose my work if I do that. Now, come with me or I'll call security.
+I'm sorry, I can't. I'd lose my job, and my family would starve. Please come with me willingly, or I'll have to call security.
 ---------------------------------
 #NODEID#
 35
@@ -398,9 +398,9 @@ No can do, I would lose my work if I do that. Now, come with me or I'll call sec
 True
 ---
 #COMMENT#
-Follow him out, losing the opportunity to save the children
+Follow him out, leaving the children to their fate.
 #COMMENT#
-Disregard him and continue your self-appointed mission. You can hear him leave.
+Tell him you understand, and he can call security. You'll try to save the children before they arrive.
 ---------------------------------
 #NODEID#
 36
@@ -410,7 +410,7 @@ Disregard him and continue your self-appointed mission. You can hear him leave.
 False
 ---
 #COMMENT#
-I can do that, but only if you break it so they don't know I helped you.
+I guess I can do that... But you need to break it. Make it so they can't tell I helped.
 ---------------------------------
 #NODEID#
 37
@@ -420,7 +420,7 @@ I can do that, but only if you break it so they don't know I helped you.
 True
 ---
 #COMMENT#
-No can do, I don't have time for that.
+No can do. I don't have time for that.
 #COMMENT#
 Sure, not a problem.
 #COMMENT#
@@ -434,7 +434,7 @@ What if you come back in an hour to re-activate it? No one the wiser.
 False
 ---
 #COMMENT#
-No can do too then, I can't risk my job for you. Sorry grand ma'. I won't tell on you at least.
+Look, I can't risk my job. I need to feed my family. Sorry. Best I can do for you is continue my round and forget I saw you here.
 ---------------------------------
 #NODEID#
 39
@@ -444,7 +444,7 @@ No can do too then, I can't risk my job for you. Sorry grand ma'. I won't tell o
 True
 ---
 #COMMENT#
-You watch him leave.
+He leaves.
 ---------------------------------
 #NODEID#
 40
@@ -454,7 +454,7 @@ You watch him leave.
 False
 ---
 #COMMENT#
-Perfect, that's a deal!
+Deal!
 ---------------------------------
 #NODEID#
 41
@@ -464,11 +464,11 @@ Perfect, that's a deal!
 True
 ---
 #COMMENT#
-Thank you. (do not break the tower)
+Thank you for trusting me. (Do not break the tower.)
 #COMMENT#
-Deal. (Shake hands and break the tower)
+Deal. (Shake hands and break the tower.)
 #COMMENT#
-Thank you so much, you're a hero. (Pretend to break the tower)
+Thank you so much, you're a hero. (Pretend to break the tower.)
 ---------------------------------
 #NODEID#
 42
@@ -478,7 +478,7 @@ Thank you so much, you're a hero. (Pretend to break the tower)
 False
 ---
 #COMMENT#
-Smart! Let's do that! I'll be off now and back in an hour.
+Smart! Let's do that! I'll walk around for a bit and come back in an hour. You have to be gone by then.
 ---------------------------------
 #NODEID#
 43
@@ -488,7 +488,7 @@ Smart! Let's do that! I'll be off now and back in an hour.
 False
 ---
 #COMMENT#
-huho
+Hu ho...
 ---------------------------------
 #NODEID#
 44
@@ -498,7 +498,7 @@ huho
 False
 ---
 #COMMENT#
-nice
+Nice.
 ---------------------------------
 #NODEID#
 45
@@ -508,7 +508,7 @@ nice
 False
 ---
 #COMMENT#
-Let's find that secret door now, before the Knives find me ... and you.
+Let's find that secret door now, before the Knives find us. You're as dead as I am for helping me escape.
 ---------------------------------
 #NODEID#
 46
@@ -528,7 +528,7 @@ Sure...
 True
 ---
 #COMMENT#
-watch him leave
+He leaves.
 ---------------------------------
 #NODEID#
 48
@@ -538,7 +538,7 @@ watch him leave
 False
 ---
 #COMMENT#
-leave
+Leave.
 ---------------------------------
 #NODEID#
 49
@@ -548,7 +548,7 @@ leave
 False
 ---
 #COMMENT#
-security is coming
+Security is coming!
 ---------------------------------
 #NODEID#
 50
@@ -558,7 +558,7 @@ security is coming
 False
 ---
 #COMMENT#
-leave
+Leave.
 ---------------------------------
 #NODEID#
 51
@@ -568,7 +568,7 @@ leave
 False
 ---
 #COMMENT#
-security is on their way
+Security is on their way. You don't have a lot of time.
 ---------------------------------
 #NODEID#
 52
@@ -578,7 +578,7 @@ security is on their way
 False
 ---
 #COMMENT#
-leave
+Leave.
 ---------------------------------
 #NODEID#
 53
@@ -588,7 +588,7 @@ leave
 False
 ---
 #COMMENT#
-security is on their way
+Security is on their way. You don't have a lot of time.
 ---------------------------------
 #NODEID#
 54
@@ -608,9 +608,9 @@ Huho! What happened here?
 True
 ---
 #COMMENT#
-I destroyed that monstruosity!
+I destroyed that monstrosity! It was going to kill the children.
 #COMMENT#
-It was broken when I arrived...
+It was like that when I got here!
 ---------------------------------
 #NODEID#
 56
@@ -620,7 +620,7 @@ It was broken when I arrived...
 False
 ---
 #COMMENT#
-Why? How? I will  have to tell them, don't want to be fired.
+What? How? I will have to tell them, I can't lose this job.
 ---------------------------------
 #NODEID#
 57
@@ -630,9 +630,9 @@ Why? How? I will  have to tell them, don't want to be fired.
 True
 ---
 #COMMENT#
-Sure go ahead.
+Sure, go ahead.
 #COMMENT#
-Wait, please, I am trying to save children and I could use a bit more time.
+Wait, please! I am trying to save the children, I could use a bit more time.
 ---------------------------------
 #NODEID#
 58
@@ -642,7 +642,7 @@ Wait, please, I am trying to save children and I could use a bit more time.
 False
 ---
 #COMMENT#
-leaves calling security
+As he leaves, you can already see him reaching for his radio to report you.
 ---------------------------------
 #NODEID#
 59
@@ -652,7 +652,7 @@ leaves calling security
 False
 ---
 #COMMENT#
-Children? I ... I have kids. I can  give you time but please hurry!
+Children? I ... I have kids. I can give you some time, but please hurry!
 ---------------------------------
 #NODEID#
 60
@@ -672,7 +672,7 @@ Thanks.
 False
 ---
 #COMMENT#
-I have to go for now
+I have to go now.
 ---------------------------------
 #NODEID#
 62
@@ -682,7 +682,7 @@ I have to go for now
 False
 ---
 #COMMENT#
-I have to tell them and security, or maybe you can? I have kids, I really can't lose that job!
+I have to tell them and security. Or maybe you can? I have kids, I really can't lose this job!
 ---------------------------------
 #NODEID#
 63
@@ -704,7 +704,7 @@ Nope, not here to help you out buddy, that's your problem now.
 False
 ---
 #COMMENT#
-Thank you so much
+Thank you so much.
 ---------------------------------
 #NODEID#
 65
